@@ -19,6 +19,7 @@
             --muted: #6C757D;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
         body { font-family: 'Inter', sans-serif; color: var(--text); line-height: 1.6; background: var(--light); }
         h1, h2, h3, h4 { font-family: 'Oswald', sans-serif; font-weight: 600; letter-spacing: 0.5px; }
         a { color: var(--secondary); text-decoration: none; }
@@ -30,42 +31,49 @@
         .logo span { color: var(--secondary); }
         nav ul { display: flex; list-style: none; gap: 30px; }
         nav ul a { color: white; font-weight: 500; }
-        .hero { background: linear-gradient(135deg, var(--primary) 0%, #123456 100%); color: white; padding: 120px 0 80px; text-align: center; }
-        .hero h1 { font-size: 4.5rem; margin-bottom: 10px; }
-        .hero .tagline { font-size: 1.8rem; color: var(--secondary); margin-bottom: 20px; font-weight: 500; }
-        .hero p { font-size: 1.25rem; max-width: 800px; margin: 0 auto 30px; opacity: 0.95; }
+        .hero { background: linear-gradient(135deg, var(--primary) 0%, #123456 100%); color: white; padding: 140px 0 100px; text-align: center; position: relative; }
+        .hero h1 { font-size: 5rem; margin-bottom: 10px; line-height: 1.1; }
+        .hero .tagline { font-size: 2rem; color: var(--secondary); margin-bottom: 20px; font-weight: 500; }
+        .hero p { font-size: 1.3rem; max-width: 800px; margin: 0 auto 30px; opacity: 0.95; }
         .btn { display: inline-block; background: var(--secondary); color: var(--dark); padding: 14px 32px; border-radius: 50px; font-weight: 600; font-size: 1.1rem; transition: all 0.3s; margin: 5px; }
         .btn:hover { background: #00a892; transform: translateY(-2px); text-decoration: none; }
         .btn-outline { background: transparent; border: 2px solid white; color: white; }
         .btn-outline:hover { background: white; color: var(--dark); }
-        section { padding: 80px 0; }
-        section h2 { font-size: 2.8rem; text-align: center; margin-bottom: 15px; color: var(--primary); }
-        section .subtitle { text-align: center; color: var(--muted); margin-bottom: 50px; font-size: 1.1rem; }
+        section { padding: 90px 0; }
+        section h2 { font-size: 3rem; text-align: center; margin-bottom: 15px; color: var(--primary); }
+        section .subtitle { text-align: center; color: var(--muted); margin-bottom: 50px; font-size: 1.15rem; }
         .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
-        .about-text h3 { font-size: 2rem; margin-bottom: 20px; color: var(--primary); }
-        .about-text p { margin-bottom: 15px; }
+        .about-text h3 { font-size: 2.2rem; margin-bottom: 20px; color: var(--primary); }
+        .about-text p { margin-bottom: 15px; font-size: 1.05rem; }
         .highlight { background: var(--secondary); color: var(--dark); padding: 2px 8px; border-radius: 4px; font-weight: 600; }
-        .qual-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .qual-card { background: white; border-radius: 12px; padding: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: transform 0.3s; }
-        .qual-card:hover { transform: translateY(-5px); }
+        .qual-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .qual-card { background: white; border-radius: 12px; padding: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: transform 0.3s, box-shadow 0.3s; }
+        .qual-card:hover { transform: translateY(-8px); box-shadow: 0 12px 25px rgba(0,0,0,0.12); }
         .qual-card h4 { color: var(--primary); margin-bottom: 10px; font-size: 1.3rem; }
         .qual-card .date { color: var(--secondary); font-weight: 600; font-size: 0.9rem; }
         .qual-card p { color: var(--muted); font-size: 0.95rem; margin-top: 10px; }
         .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
-        .service-card { background: white; border-radius: 12px; padding: 30px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+        .service-card { background: white; border-radius: 12px; padding: 30px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08); transition: transform 0.3s; }
+        .service-card:hover { transform: translateY(-5px); }
         .service-card h3 { color: var(--primary); margin: 15px 0; }
-        .icon { font-size: 2.5rem; color: var(--secondary); }
+        .icon { font-size: 2.8rem; color: var(--secondary); }
         .awards { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
-        .award { background: white; padding: 25px; border-radius: 12px; text-align: center; max-width: 280px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+        .award { background: white; padding: 30px; border-radius: 12px; text-align: center; max-width: 300px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+        .resources-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 30px; }
+        .resource-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+        .resource-card img { width: 100%; height: auto; display: block; }
+        .resource-card .content { padding: 20px; }
         .contact { background: var(--primary); color: white; }
         .contact h2 { color: white; }
         .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
         .contact a { color: var(--secondary); }
-        footer { background: var(--dark); color: white; text-align: center; padding: 30px 0; }
+        footer { background: var(--dark); color: white; text-align: center; padding: 40px 0; }
         @media (max-width: 768px) {
             .about-grid, .contact-grid { grid-template-columns: 1fr; }
-            .hero h1 { font-size: 2.8rem; }
+            .hero h1 { font-size: 3rem; }
+            .hero { padding: 100px 0 60px; }
             nav ul { display: none; }
+            .resources-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -78,6 +86,7 @@
                     <li><a href="#about">About</a></li>
                     <li><a href="#qualifications">Qualifications</a></li>
                     <li><a href="#services">Services</a></li>
+                    <li><a href="#resources">Resources</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
@@ -108,7 +117,7 @@
                     <p><strong>Mission:</strong> Build strong bodies, strong minds, and strong communities — one person at a time.</p>
                 </div>
                 <div>
-                    <p style="font-size: 1.1rem; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);">
+                    <p style="font-size: 1.15rem; background: white; padding: 35px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); font-style: italic;">
                         “I know what it’s like to feel like you’re at rock bottom. Through fitness, education, and community, I rebuilt myself. Now I dedicate my life to helping others do the same. Because no matter how lost you feel, it’s never too late to change your story.”
                     </p>
                     <p style="margin-top: 20px; text-align: center; color: var(--muted);">— Euan Mutch, Founder, New Mindset New Power</p>
@@ -127,7 +136,7 @@
                 </div>
                 <div class="award">
                     <h3>Heart & Soul Awards 2026</h3>
-                    <p>Recognised across multiple categories</p>
+                    <p>Mental Health Advocate & Upcoming Brand</p>
                 </div>
                 <div class="award">
                     <h3>Featured in FitPro</h3>
@@ -173,7 +182,7 @@
                     <p>£2,000,000 cover. Fully insured for 1-1 and group sessions.</p>
                 </div>
             </div>
-            <p style="text-align: center; margin-top: 30px; color: var(--muted);">Additional training: Mental Health Awareness, Life Coaching, Peri/Post-Menopause Exercise & Nutrition, and more. Full certificate gallery available in the downloadable portfolio package.</p>
+            <p style="text-align: center; margin-top: 40px; color: var(--muted);">Additional training in Mental Health Awareness, Life Coaching, and Peri/Post-Menopause Exercise & Nutrition. All certificates available upon request or viewable in full portfolio package.</p>
         </div>
     </section>
 
@@ -200,7 +209,7 @@
                 <div class="service-card">
                     <div class="icon">🧠</div>
                     <h3>Recovery Through Fitness</h3>
-                    <p>Support for people in recovery. Safe, adaptable training with lived experience. Message "RISE".</p>
+                    <p>Support for people in recovery. Safe, adaptable training with lived experience.</p>
                 </div>
                 <div class="service-card">
                     <div class="icon">🤝</div>
@@ -213,6 +222,28 @@
                     <p>Remote support through My PT Hub. Habit change and accountability.</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section id="resources">
+        <div class="container">
+            <h2>Free Resources</h2>
+            <p class="subtitle">Educational tools to support your journey – mindset, nutrition, and sustainable habits</p>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="content">
+                        <h3>Why It’s So Easy to Overeat Junk Food</h3>
+                        <p>Understanding marketing tricks, portion sizes, variety, and how to take back control. Practical strategies to build awareness and stop overeating.</p>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="content">
+                        <h3>How to Stay in Shape When You’re Busy</h3>
+                        <p>A 10-minute minimalist workout you can do anywhere, plus tips for making fitness automatic even during hectic times.</p>
+                    </div>
+                </div>
+            </div>
+            <p style="text-align: center; margin-top: 30px;">These Precision Nutrition-inspired resources are available as high-quality posters. Contact me for the full versions or join a session to apply the principles.</p>
         </div>
     </section>
 
