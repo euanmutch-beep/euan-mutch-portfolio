@@ -1,26 +1,30 @@
 # Euan Mutch | New Mindset New Power Portfolio
 
-Professional portfolio website showcasing qualifications, services, story, and expertise of Euan Mutch, CIMSPA Personal Trainer Practitioner and Founder of New Mindset New Power.
+Professional portfolio website for Euan Mutch – Award-Winning Personal Trainer, Founder of New Mindset New Power.
 
 ## Live Site
-Enable GitHub Pages to make it live at:
+Once GitHub Pages is enabled, the site will be live at:
+
 **https://euanmutch-beep.github.io/euan-mutch-portfolio/**
 
-### How to Enable
-1. Go to repository **Settings > Pages**
-2. Source: Deploy from a branch
-3. Branch: **main** / **/(root)**
-4. Save
+### Enable GitHub Pages (1 minute)
+1. Go to the repository: https://github.com/euanmutch-beep/euan-mutch-portfolio
+2. Settings → Pages
+3. Source: Deploy from a branch
+4. Branch: **main** / **/(root)**
+5. Save
 
-The site will be available in a few minutes.
+The site will go live within a few minutes.
 
-## Full Visual Version
-A complete package with certificate images, infographics, and gallery is available for download or custom hosting (e.g. connect to newmindsetnewpower.net).
+## What’s Included
+- Compelling story & mission
+- Awards (British Fitness Awards 2026 Best Male PT, Heart & Soul Awards)
+- Full qualifications & CPD list with dates
+- Services (1-1, bootcamps, recovery, menopause, online)
+- Resources section
+- Contact details & booking links
 
-## Contact
-- Email: euanmutchfitness@gmail.com
-- Book: https://mutchfitness.mypthub.net
-- Linktree: https://linktr.ee/euanmutchnmnp
-- Instagram: @euanmutchnmnp
+## Next Steps for a Fully Visual Version
+Upload certificate images and the Precision Nutrition posters into an `images/` folder and update the HTML to display them in a gallery.
 
 **Reset • Rebuild • Rise**
