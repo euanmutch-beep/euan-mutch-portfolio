@@ -16,15 +16,15 @@ Once GitHub Pages is enabled, the site will be live at:
 
 The site will go live within a few minutes.
 
-## What’s Included
-- Compelling story & mission
-- Awards (British Fitness Awards 2026 Best Male PT, Heart & Soul Awards)
-- Full qualifications & CPD list with dates
-- Services (1-1, bootcamps, recovery, menopause, online)
-- Resources section
-- Contact details & booking links
+## Features
+- Compelling personal story & mission (Reset • Rebuild • Rise)
+- Awards recognition
+- Full qualifications & CPD with visual certificate gallery (click to enlarge)
+- Services tailored to recovery, older adults, brain health, and more
+- Contact details, booking links, and socials
+- Fully insured status highlighted
 
-## Next Steps for a Fully Visual Version
-Upload certificate images and the Precision Nutrition posters into an `images/` folder and update the HTML to display them in a gallery.
+## Visual Certificates
+The current index.html includes embedded images of your key certificates for a professional gallery view.
 
 **Reset • Rebuild • Rise**
